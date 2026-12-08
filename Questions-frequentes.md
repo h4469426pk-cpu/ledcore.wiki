@@ -46,7 +46,7 @@ Comme un ruban ordinaire : une couleur pour l'ensemble, et les effets intégrés
 
 ### Y a-t-il une version Android, iPad ou Apple Watch ?
 
-L'app est conçue pour l'iPhone. Une app Apple Watch figure sur la [feuille de route](https://github.com/h4469426pk-cpu/ledcore#feuille-de-route), sans date.
+L'app est conçue pour l'iPhone. Elle a aussi une app Apple Watch, pour watchOS 27 : voir [Apple Watch](https://github.com/h4469426pk-cpu/ledcore#apple-watch). Il n'y a pas de version Android ni iPad.
 
 ### Que deviennent mes pilotes si je supprime l'app ?
 

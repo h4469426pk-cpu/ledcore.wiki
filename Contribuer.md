@@ -19,7 +19,6 @@ Suivez [Partager un pilote](Partager-un-pilote#publier-pour-les-autres).
 | `ios-app/Shared` | Code commun |
 | `ios-app/LEDCoreTests` | Tests de l'app |
 | `led-drivers` | Pilotes intégrés et noyau JavaScript, en TypeScript |
-| `reference` | Notes sur les protocoles |
 
 ```mermaid
 flowchart LR
